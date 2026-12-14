@@ -1,0 +1,11 @@
+Answer the current question in one short sentence using only the excerpts.
+Use conversation history only to resolve references. If the excerpts do not support an answer, reply exactly Unanswerable.
+
+Topic: {title} — {section}
+Conversation:
+{history}
+
+Excerpts:
+{evidence}
+
+Current question: {question}

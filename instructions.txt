@@ -1,0 +1,7 @@
+Implementation on BITS PRAYOGSHALA lab is preferred in case of any challenges, please provide screenshot of the issue and proceed with implementation on another suitable platform.
+Please mention the contribution of each group member (NAME, ID, CONTRIBUTION).
+No extension on the deadline.
+As it is a group assignment, only one group member needs to submit the assignment on behalf of the group.
+Submit Zip file (file name should be your groupnumber) containing all the deliverables specified in Problem statement.
+No extension on the deadline.
+Any queries related to this Problem Statement should be addressed to Ajay Naik, Course LF

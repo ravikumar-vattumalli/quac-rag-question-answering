@@ -1,0 +1,18 @@
+# Virtual environments & Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Model weights & archives
+*.gguf
+*.zip
+
+# Datasets & generated outputs
+data/
+audit.txt
+*.jsonl
+!sample.jsonl
+
+# OS / Editor
+.DS_Store
