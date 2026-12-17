@@ -16,3 +16,7 @@ audit.txt
 
 # OS / Editor
 .DS_Store
+
+data/
+*.gguf
+__pycache__/

@@ -1,0 +1,306 @@
+[1/100] Q: what happened in 1983?
+  A: In 1983, Anna Vissi married Nikos Karvelas, a composer, with whom she had collaborated in 1975 and gave birth to her daughter Sofia in November.
+  faithfulness=1.0 relevance=0.25
+[2/100] Q: did they have any children?
+  A: Yes, they had a daughter named Sofia who was born in November 1983.
+  faithfulness=0.5 relevance=0.25
+[3/100] Q: did she have any other children?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[4/100] Q: what collaborations did she do with nikos?
+  A: In 1983-1989, Anna Vissi collaborated with Nikos Karvelas, a composer, in 1975 and continued their collaboration after their marriage in November 1983.
+  faithfulness=0.3333333333333333 relevance=0.25
+[5/100] Q: what influences does he have in her music?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[6/100] Q: what were some of the songs?
+  A: The songs include "I Want To Be A Star," "I'm Crying," and "Pseftika."
+  faithfulness=1.0 relevance=0.25
+[7/100] Q: how famous was it?
+  A: "Pseftika" became a big hit and the album "Fotia" (Fire) reached platinum status, selling 180,000 copies and becoming the second best selling record of 1990.
+  faithfulness=1.0 relevance=0.25
+[8/100] Q: did she have any other famous songs?
+  A: "Pseftika" was one of her famous songs, becoming a big hit and reaching platinum status.
+  faithfulness=1.0 relevance=0.25
+[9/100] Q: Did they have any clues?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[10/100] Q: How did they target her email?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[11/100] Q: Did they get into trouble for that?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[12/100] Q: Did they have any murder suspects?
+  A: The excerpts do not provide information about any murder suspects for Anna Politkovskaya's murder.
+  faithfulness=1.0 relevance=0.25
+[13/100] Q: Did they go to jail?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[14/100] Q: Is there anything else interesting in the article?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[15/100] Q: Are they close to solving it?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[16/100] Q: Is it similar to any other cases?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[17/100] Q: Why did he return to the WWWF?
+  A: He returned to the WWWF because he lost his title to Jerry Lawler and needed to regain his status as a champion.
+  faithfulness=0.0 relevance=0.25
+[18/100] Q: What was his agreement with McMahon?
+  A: His agreement with McMahon was to return to the WWWF and regain his title after losing it to Jerry Lawler.
+  faithfulness=0.0 relevance=0.25
+[19/100] Q: How did people respond to his return?
+  A: People responded positively to his return as champion, as he became a fan favorite due to his handshake deal with McMahon and his matches against various wrestlers.
+  faithfulness=0.3333333333333333 relevance=0.2403846153846154
+[20/100] Q: What else happened during 1977-1981?
+  A: During 1977-1981, Billy Graham returned to the WWWF, regained the title, faced various wrestlers, and became a fan favorite, though he faced challenges and feuds, including one with Dusty Rhodes.
+  faithfulness=0.6 relevance=0.25
+[21/100] Q: Did he defeat anyone else?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[22/100] Q: What happened after he defeated Bruno?
+  A: After defeating Bruno Sammartino for the WWWF Heavyweight Championship, Billy Graham faced various wrestlers, including Jack Brisco, Dusty Rhodes, Pedro Morales, Don Muraco, Mil Mascaras, Strong Kobayashi, and Riki Choshu, and became a fan favorite, though he also faced challenges and feuds, such as one with Dusty Rhodes.
+  faithfulness=0.75 relevance=0.24468085106382978
+[23/100] Q: Who took the title after?
+  A: Bruno Sammartino took the title after Billy Graham.
+  faithfulness=0.0 relevance=0.25
+[24/100] Q: what disputes did he have?
+  A: Billy Graham had disputes with the McMahons, including a lawsuit against them over steroid use allegations and a public awareness campaign regarding steroid dangers, which included false allegations of child sexual abuse by WWF officials.
+  faithfulness=1.0 relevance=0.25
+[25/100] Q: why?
+  A: Billy Graham made false allegations of child sexual abuse by WWF officials during his public awareness campaign on The Phil Donahue Show in 1992, which he later admitted was his most shameful moment.
+  faithfulness=1.0 relevance=0.0
+[26/100] Q: did he win the lawsuit?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[27/100] Q: what happened after the suit failed?
+  A: After the suit failed, Graham wrote an apology to McMahon but received no response until his 2002 liver transplant. Five years after being inducted into the WWE Hall of Fame, Graham was released from his consultancy position in World Wrestling Entertainment.
+  faithfulness=1.0 relevance=0.25
+[28/100] Q: how did the campaign do?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[29/100] Q: did these allegations get anywhere?
+  A: These allegations did not get resolved as Graham received no response to his apology from McMahon until his liver transplant in 2002.
+  faithfulness=0.5 relevance=0.25
+[30/100] Q: was he able to get money from them after all?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[31/100] Q: How was Jack Thompson's related to Manhunt?
+  A: Jack Thompson was related to Manhunt as he warned the developers about its potential to inspire copycat killings.
+  faithfulness=0.5 relevance=0.25
+[32/100] Q: What did the media claim?
+  A: The media claimed that a copy of the game Manhunt was found in the room of the murderer Warren Leblanc.
+  faithfulness=1.0 relevance=0.23684210526315788
+[33/100] Q: Was this an honest mistake by the media?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[34/100] Q: What was Jack Thompson's reaction to the matter?
+  A: Jack Thompson reacted by warning game developers about the potential for the game to inspire copycat killings, specifically mentioning Manhunt.
+  faithfulness=1.0 relevance=0.0
+[35/100] Q: Did Rockstar respond?
+  A: Jack Thompson warned Rockstar Games about the potential for the game to inspire copycat killings, specifically mentioning Manhunt, but the excerpts do not provide information on Rockstar's response.
+  faithfulness=1.0 relevance=0.0
+[36/100] Q: Did Thompson take any legal action against Rockstar following the murders?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[37/100] Q: What was the result of the lawsuit?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[38/100] Q: How did Thompson respond?
+  A: Thompson responded by petitioning U.S. District Court, SD FL to block the impending lawsuit against Take-Two, arguing that video games purchased for private entertainment could not be considered public nuisances.
+  faithfulness=0.6666666666666666 relevance=0.25
+[39/100] Q: What was his plan then?
+  A: His plan then was to continue praying for Take-Two and its lawyers to do something, as he had been doing.
+  faithfulness=1.0 relevance=0.0
+[40/100] Q: Did he "strike back"?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[41/100] Q: Did Thompson have any other notable actions in the article?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[42/100] Q: What plays was she in?
+  A: Daimones, a Greek rock opera based on a libretto by Stavros Sideras, was performed at Attikon Theater in Athens in 1991.
+  faithfulness=1.0 relevance=0.25
+[43/100] Q: When did she start doing television?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[44/100] Q: What is Daimones?
+  A: Daimones is a Greek rock opera based on a libretto by Stavros Sideras, performed at Attikon Theater in Athens in 1991.
+  faithfulness=0.8888888888888888 relevance=0.25
+[45/100] Q: Did Daimones make it to Broadway?
+  A: Daimones did not make it to Broadway; it was played on foreign TV stations instead.
+  faithfulness=1.0 relevance=0.25
+[46/100] Q: Did she do any plays after Daimones?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[47/100] Q: Did the opera receive good reviews?
+  A: The opera Daimones received mostly negative reviews from professional critics.
+  faithfulness=1.0 relevance=0.25
+[48/100] Q: What television appearances did she make?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[49/100] Q: Did she host any other shows?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[50/100] Q: Did the company win the lawsuit?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[51/100] Q: Did she pay the company?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[52/100] Q: What charity work did he do?
+  A: Ian McKellen supported Age UK through TV advertisements in 2010 and helped save the Isaac Theatre Royal in New Zealand after an earthquake.
+  faithfulness=1.0 relevance=0.25
+[53/100] Q: Was it a success?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[54/100] Q: Did he do any other charity work?
+  A: Ian McKellen also did a special New Zealand tour "Shakespeare, Tolkien, and You!" with proceeds going to help save the Isaac Theatre Royal, which was damaged in a 2011 earthquake.
+  faithfulness=1.0 relevance=0.25
+[55/100] Q: What does he do for them?
+  A: He supports individual theatres through his charity work, such as the Isaac Theatre Royal in New Zealand and the Park Theatre in London.
+  faithfulness=0.6666666666666666 relevance=0.25
+[56/100] Q: Is the program considered a success?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[57/100] Q: Did he do any other charity work?
+  A: He also supported individual theatres through his charity work, such as the Isaac Theatre Royal in New Zealand and the Park Theatre in London.
+  faithfulness=0.0 relevance=0.25
+[58/100] Q: Where were the theaters located?
+  A: The theaters located were the Isaac Theatre Royal in New Zealand and the Park Theatre in London.
+  faithfulness=1.0 relevance=0.25
+[59/100] Q: Was he involved in other projects?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[60/100] Q: Was death of a Ladies man an album?
+  A: Death of a Ladies' Man was an album released by Leonard Cohen in 1977, produced by Phil Spector.
+  faithfulness=1.0 relevance=0.25
+[61/100] Q: What this album successful?
+  A: End of the Century, the album produced by Phil Spector for the Ramones, contains some of the best known and most successful Ramones singles.
+  faithfulness=1.0 relevance=0.2391304347826087
+[62/100] Q: Who performed if he cowrote and produced?
+  A: Phil Spector cowrote and produced the album End of the Century for the Ramones.
+  faithfulness=0.0 relevance=0.25
+[63/100] Q: What can you tell me about End of the Century album?
+  A: End of the Century is the Ramones album produced by Phil Spector in 1979, containing successful Ramones singles like "Rock 'n' Roll High School" and "Baby, I Love You."
+  faithfulness=1.0 relevance=0.25
+[64/100] Q: What singles came from that album?
+  A: The singles from the Ramones album "End of the Century" include "Rock 'n' Roll High School", "Do You Remember Rock 'n' Roll Radio?", and their cover of "Baby, I Love You" for the Ronettes.
+  faithfulness=1.0 relevance=0.23484848484848486
+[65/100] Q: Was this album a success?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[66/100] Q: Are there any other interesting aspects about this article?
+  A: Marky Ramone's recollection of working with Phil Spector, where he mentioned that Spector had a license to carry and never held them hostage, is an interesting aspect of this article.
+  faithfulness=1.0 relevance=0.25
+[67/100] Q: Did they arrest him for doing this?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[68/100] Q: What was the Great Plague?
+  A: The Great Plague affected Samuel Pepys positively, leading to him quadrupling his fortune and living his happiest year, despite his concerns and activities to protect himself.
+  faithfulness=1.0 relevance=0.0
+[69/100] Q: What was included in this plague?
+  A: The Great Plague included serious concerns for Samuel Pepys, but it also led to him living his happiest year, quadrupling his fortune, and working very hard.
+  faithfulness=1.0 relevance=0.25
+[70/100] Q: What happened to the poor?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[71/100] Q: Did they become sick?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[72/100] Q: Around what year was this happening?
+  A: This event was happening in 1665, as indicated by Pepys's reference to his "plague year" and his activities during that time.
+  faithfulness=0.75 relevance=0.25
+[73/100] Q: What was the cause?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[74/100] Q: Did the plague ever come to an end?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[75/100] Q: Are there any other interesting aspects about this article?
+  A: Samuel Pepys, despite the Great Plague affecting others, found the 1665 plague year one of the happiest of his life, working hard and quadrupling his fortune.
+  faithfulness=1.0 relevance=0.0
+[76/100] Q: Why was it so happy?
+  A: Samuel Pepys found the Great Plague of 1665 one of the happiest of his life despite the seriousness of the plague, working hard and quadrupling his fortune.
+  faithfulness=1.0 relevance=0.0
+[77/100] Q: How else did this effect him?
+  A: Despite the seriousness of the plague, Samuel Pepys found the 1665 Great Plague one of the happiest of his life, working hard and quadrupling his fortune.
+  faithfulness=0.5 relevance=0.0
+[78/100] Q: What types of things did he get done?
+  A: He worked very hard and quadrupled his fortune during the Great Plague of 1665.
+  faithfulness=1.0 relevance=0.25
+[79/100] Q: Did Pepys have a wife?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[80/100] Q: Does he have any children?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[81/100] Q: What did he do in his personal life?
+  A: In his personal life, Samuel Pepys liked wine, plays, and the company of other people, was curious, composed, sang, and played various musical instruments, and was known to be brutal to his servants.
+  faithfulness=1.0 relevance=0.25
+[82/100] Q: Was he a business man?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[83/100] Q: What was he also?
+  A: He was also a widely cultivated man, taking an interest in books, music, the theatre, and science.
+  faithfulness=1.0 relevance=0.25
+[84/100] Q: What was he passionately interested in?
+  A: He was passionately interested in music, books, the theatre, and science.
+  faithfulness=0.75 relevance=0.25
+[85/100] Q: What instruments did he play?
+  A: He played the lute, viol, violin, flageolet, recorder and spinet to varying degrees of proficiency.
+  faithfulness=1.0 relevance=0.25
+[86/100] Q: Was he wealthy?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[87/100] Q: Did he have any other interest?
+  A: He was also a keen singer, performing at home, in coffee houses, and even in Westminster Abbey, and taught his wife to sing and paid for dancing lessons for her.
+  faithfulness=1.0 relevance=0.25
+[88/100] Q: Why did the dancing lessons stop?
+  A: The dancing lessons stopped because Pepys became jealous of the dancing master.
+  faithfulness=1.0 relevance=0.0
+[89/100] Q: What else is notable about his personal life?
+  A: He was also a keen singer, performing at home, in coffee houses, and even in Westminster Abbey, and taught his wife to sing and paid for dancing lessons for her, though these stopped when he became jealous of the dancing master.
+  faithfulness=1.0 relevance=0.25
+[90/100] Q: Did he beat them?
+  A: Unanswerable
+  faithfulness=None relevance=None
+[91/100] Q: what did he do in Chattanooga
+  A: In Chattanooga, Satchel Paige demonstrated exceptional pitching, recording 17 strikeouts against the Cuban Stars, breaking the then-major league record, and later being rented out to other teams to attract larger crowds.
+  faithfulness=1.0 relevance=0.25
+[92/100] Q: how did he discover him
+  A: Alex Herman, a former friend from the Mobile slums, discovered Satchel Paige in Chattanooga and offered him a job.
+  faithfulness=1.0 relevance=0.25
+[93/100] Q: what position did he play
+  A: Unanswerable
+  faithfulness=None relevance=None
+[94/100] Q: how did they help him
+  A: Sam Streeter and Harry Salmon helped Paige improve and mature as a pitcher with the support of his manager Bill Gatewood.
+  faithfulness=1.0 relevance=0.25
+[95/100] Q: when did he go to Birmingham
+  A: Satchel Paige went to Birmingham in 1927 when his contract was sold to the Birmingham Black Barons of the major Negro National League (NNL).
+  faithfulness=1.0 relevance=0.25
+[96/100] Q: how did he feel about this
+  A: Unanswerable
+  faithfulness=None relevance=None
+[97/100] Q: how did he do with this team
+  A: Paige struggled with the Birmingham Black Barons, being wild and awkward, as evidenced by his performance in a big game against the St. Louis Stars where he incited a brawl.
+  faithfulness=0.6666666666666666 relevance=0.25
+[98/100] Q: What made him leave the team
+  A: His leaving the team was due to him inciting a brawl during a game against the St. Louis Stars when his fastball hit the hand of the catcher, leading to a physical altercation that involved the police and a near riot.
+  faithfulness=0.6666666666666666 relevance=0.25
+[99/100] Q: where was he born?
+  A: Bleu was born in Brooklyn, New York.
+  faithfulness=1.0 relevance=0.25
+[100/100] Q: when was he born?
+  A: Bleu was born in 1991 in Brooklyn, New York.
+  faithfulness=0.5 relevance=0.25
+
+Judge model: llama3.1:8b
+Questions: 100
+Faithfulness (answered only): 0.810 (n=60)
+Answer relevance (answered only): 0.212 (n=60)
+Unanswerable precision 0.325, recall 0.619, F1 0.426, accuracy 0.650
