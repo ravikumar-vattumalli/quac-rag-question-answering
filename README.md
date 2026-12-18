@@ -33,7 +33,6 @@ The model receives the two highest-ranked sections in their original order. It g
 
 **Unanswerable questions.** An answer of “Unanswerable” makes no claims, so it is not scored for faithfulness or relevance. These cases are instead compared with the gold labels using precision, recall, F1 and accuracy.
 
-**Human check.** The script writes `human_review.csv` with the judge scores beside empty columns for my own ratings, so the judge can be compared with human judgement.
 
 ### Running the program
 
@@ -73,7 +72,6 @@ The full output is in `eval_log.txt` and `eval_summary.txt`. Per-question scores
 
 **Answer relevance.** The mean of 0.212 is low. The score is rescaled from a 1 to 5 rating, so it corresponds to ratings of mostly 1 or 2. This may reflect weak answers, but it may also mean that the 8B judge is strict or that its prompt example anchored it towards low ratings. I did not re-run the judge to separate these, so this score should be read with caution.
 
-[Add after the human check: how closely the judge agreed with my ratings and the main failure cases.]
 
 ### Files
 
